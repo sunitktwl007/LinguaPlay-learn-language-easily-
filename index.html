@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LinguaPlay — Learn Languages the Fun Way</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <div class="logo-mark">LP</div>
+        <div class="logo-text">LinguaPlay</div>
+      </div>
+
+      <input id="nav-toggle" class="nav-toggle-input" type="checkbox" />
+      <label for="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#games">Games</a></li>
+          <li><a href="#quiz">Quiz</a></li>
+          <li><a href="#translate">Translate</a></li>
+          <li><a href="#profile">Profile</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="#hero">Start Learning</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Learn Languages the Fun Way <span class="emoji">🌍</span></h1>
+        <p class="hero-sub">Play, practice and progress — bite-sized lessons and playful games for every learner.</p>
+
+        <div class="hero-actions">
+          <a href="#languages" class="btn btn-primary large">Start Learning</a>
+          <a href="#features" class="btn btn-ghost">Explore Features</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><div class="stat-value">120+</div><div class="stat-label">Lessons</div></div>
+          <div class="stat"><div class="stat-value">5</div><div class="stat-label">Languages</div></div>
+          <div class="stat"><div class="stat-value">18</div><div class="stat-label">Games</div></div>
+        </div>
+      </div>
+
+      <div class="hero-illustration">
+        <!-- Lightweight SVG mascot with simple animations -->
+        <svg class="mascot" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mascot illustration">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0" stop-color="#84fab0"/>
+              <stop offset="1" stop-color="#8fd3f4"/>
+            </linearGradient>
+            <linearGradient id="g2" x1="0" x2="1">
+              <stop offset="0" stop-color="#ffd36a"/>
+              <stop offset="1" stop-color="#ff7eb3"/>
+            </linearGradient>
+          </defs>
+
+          <g transform="translate(10,10)">
+            <circle cx="150" cy="150" r="120" fill="url(#g1)" class="mascot-body" />
+            <ellipse cx="150" cy="230" rx="70" ry="30" fill="#fff" opacity="0.08"/>
+            <circle cx="115" cy="120" r="18" fill="#fff" class="eye" />
+            <circle cx="185" cy="120" r="18" fill="#fff" class="eye" />
+            <circle cx="115" cy="120" r="7" fill="#2b2b3a" class="pupil" />
+            <circle cx="185" cy="120" r="7" fill="#2b2b3a" class="pupil" />
+            <path d="M110 170 Q150 200 190 170" stroke="#ff6b6b" stroke-width="6" fill="none" stroke-linecap="round" class="smile"/>
+            <g class="bubble">
+              <rect x="210" y="60" rx="12" ry="12" width="80" height="36" fill="url(#g2)" opacity="0.96"/>
+              <text x="220" y="86" font-size="16" fill="#fff" font-family="Nunito, sans-serif">¡Hola!</text>
+            </g>
+          </g>
+        </svg>
+
+        <div class="floating floating-1"></div>
+        <div class="floating floating-2"></div>
+      </div>
+
+    </section>
+
+    <section id="features" class="features">
+      <h2 class="section-title">Why LinguaPlay?</h2>
+      <p class="section-sub">Designed to motivate — games, streaks, and small wins.</p>
+      <div class="cards">
+        <article class="card"><div class="card-icon">🎮</div><h3>Learn with games</h3><p>Interactive mini-games that make practice fun.</p></article>
+        <article class="card"><div class="card-icon">📈</div><h3>Track progress</h3><p>Personalized XP and daily streaks to keep you going.</p></article>
+        <article class="card"><div class="card-icon">🌐</div><h3>Multi-language</h3><p>Switch between courses and learn multiple languages.</p></article>
+        <article class="card"><div class="card-icon">🔁</div><h3>Translate</h3><p>Quick phrasebook and translation UI for practice.</p></article>
+        <article class="card"><div class="card-icon">🏆</div><h3>Achievements</h3><p>Earn badges for streaks, milestones and speed.</p></article>
+        <article class="card"><div class="card-icon">👥</div><h3>Social</h3><p>Compete with friends and join study groups.</p></article>
+      </div>
+    </section>
+
+    <section id="languages" class="languages">
+      <h2 class="section-title">Choose a Language</h2>
+      <div class="lang-grid">
+        <div class="lang-card"><div class="lang-flag">🇺🇸</div><div class="lang-name">English</div><a class="btn btn-outline" href="#games">Start</a></div>
+        <div class="lang-card"><div class="lang-flag">🇯🇵</div><div class="lang-name">Japanese</div><a class="btn btn-outline" href="#games">Start</a></div>
+        <div class="lang-card"><div class="lang-flag">🇰🇷</div><div class="lang-name">Korean</div><a class="btn btn-outline" href="#games">Start</a></div>
+        <div class="lang-card"><div class="lang-flag">🇮🇳</div><div class="lang-name">Hindi</div><a class="btn btn-outline" href="#games">Start</a></div>
+        <div class="lang-card"><div class="lang-flag">🇳🇵</div><div class="lang-name">Nepali</div><a class="btn btn-outline" href="#games">Start</a></div>
+      </div>
+    </section>
+
+    <section id="games" class="games">
+      <h2 class="section-title">Games</h2>
+      <div class="game-grid">
+        <article class="game-card"><div class="game-icon">🔤</div><h3>Word Match</h3><p>Match words and meanings for bonus XP.</p></article>
+        <article class="game-card"><div class="game-icon">🧠</div><h3>Memory Game</h3><p>Flip cards and remember words to score.</p></article>
+        <article class="game-card"><div class="game-icon">⚡</div><h3>Quiz Challenge</h3><p>Timed quizzes to test speed and accuracy.</p></article>
+      </div>
+    </section>
+
+    <section id="quiz" class="quiz">
+      <h2 class="section-title">Quiz — Multiple Choice</h2>
+      <div class="quiz-card">
+        <div class="question">Q1: What is "Hello" in Japanese?</div>
+        <form class="options" aria-label="Quiz options">
+          <input type="radio" name="q1" id="q1a1" />
+          <label for="q1a1" class="option">こんにちは (Konnichiwa)</label>
+
+          <input type="radio" name="q1" id="q1a2" />
+          <label for="q1a2" class="option">さようなら (Sayonara)</label>
+
+          <input type="radio" name="q1" id="q1a3" />
+          <label for="q1a3" class="option">ありがとう (Arigato)</label>
+
+          <input type="radio" name="q1" id="q1a4" />
+          <label for="q1a4" class="option">おはよう (Ohayō)</label>
+        </form>
+      </div>
+    </section>
+
+    <section id="translate" class="translate">
+      <h2 class="section-title">Translate</h2>
+      <div class="translate-grid">
+        <div class="translate-card">
+          <label>From</label>
+          <select>
+            <option>English</option>
+            <option>Nepali</option>
+            <option>Japanese</option>
+            <option>Korean</option>
+            <option>Hindi</option>
+          </select>
+          <textarea placeholder="Type text to translate..." rows="6"></textarea>
+        </div>
+        <div class="translate-card output">
+          <label>To</label>
+          <select>
+            <option>Japanese</option>
+            <option>English</option>
+            <option>Nepali</option>
+          </select>
+          <div class="output-box">こんにちは — (This is a mock translation)</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" class="profile">
+      <h2 class="section-title">Profile</h2>
+      <div class="profile-card">
+        <div class="avatar">LP</div>
+        <div class="profile-info">
+          <h3 class="name">Sunit Katuwal</h3>
+          <div class="xp">
+            <div class="xp-label">XP</div>
+            <div class="xp-bar"><div class="xp-fill" style="--xp:74%"></div></div>
+            <div class="xp-value">74%</div>
+          </div>
+          <div class="streak"><div class="streak-icon">🔥</div><div class="streak-value">12-day streak</div></div>
+          <div class="badges"><div class="badge">🏅</div><div class="badge">🎯</div><div class="badge">⚡</div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="socials">
+        <a href="#" aria-label="Twitter" class="social">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 5.92c-.63.28-1.3.46-2 .55.72-.43 1.27-1.11 1.53-1.92-.68.4-1.43.69-2.23.85A3.63 3.63 0 0 0 13.5 8.3c0 .28.03.56.1.82-3-.15-5.66-1.6-7.45-3.8-.31.54-.48 1.16-.48 1.83 0 1.27.65 2.39 1.64 3.05-.6-.02-1.17-.18-1.67-.46v.05c0 1.76 1.25 3.23 2.91 3.57-.3.08-.63.12-.97.12-.24 0-.47-.02-.7-.07.47 1.47 1.83 2.55 3.45 2.58A7.28 7.28 0 0 1 3 19.54 10.27 10.27 0 0 0 8.84 21c6.1 0 9.44-5.05 9.44-9.44v-.43c.66-.48 1.23-1.08 1.68-1.77-.62.28-1.28.47-1.97.55z" fill="#fff"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram" class="social">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zM18.4 6.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z" fill="#fff"/></svg>
+        </a>
+        <a href="#" aria-label="YouTube" class="social">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 15l5.2-3L10 9v6zm11-7.2s-.1-2-.9-2.9c-.8-.9-1.7-.9-2.1-1C14.9 3.6 12 3.6 12 3.6h-.1s-2.9 0-5 0c-.4.1-1.3.1-2.1 1-.8.9-.9 2.9-.9 2.9S2 9 2 10.8v2.4C2 15 2.1 17 2.1 17s.1 2 .9 2.9c.8.9 1.8.9 2.3 1 1.7.2 7.6.2 7.6.2s2.9 0 5 0c.4-.1 1.3-.1 2.1-1 .8-.9.9-2.9.9-2.9s.1-2 .1-3.8v-2.4C21 9 21 7.8 21 7.8z" fill="#fff"/></svg>
+        </a>
+      </div>
+      <div class="links"> <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Contact</a> </div>
+      <div class="copyright">© 2026 LinguaPlay</div>
+    </div>
+  </footer>
+
+  <!-- Loading skeleton UI (CSS-only) -->
+  <div class="skeleton" aria-hidden="true">
+    <div class="skeleton-card"></div>
+    <div class="skeleton-card"></div>
+    <div class="skeleton-card"></div>
+  </div>
+
+</body>
+</html>
